@@ -1,0 +1,1 @@
+Welcome to the SynoMaster wiki!  My goal is by 12/4/15 have a playable vocabulary game on Windows and Linux, with several hundred word entries, made available by my site at SynoMaster.com.  SynoMaster is a python PyQt5 vocabulary game that encourages language facility.  SynoMaster is free software under the GNU 2.0 license.  Contributers and collaborators are very welcome.
